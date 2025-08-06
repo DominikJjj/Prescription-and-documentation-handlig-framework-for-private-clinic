@@ -1,0 +1,172 @@
+.container {
+    position: relative;
+    font-family: sans-serif;
+    width: 100vw;
+    height: 100vh;
+    padding: 2vh 2vw;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    color: black;
+    text-align: center;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+    border-bottom: 0.2vh solid #ddd;
+    position: relative;
+}
+
+.header2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 8vh;
+    border-bottom: 0.2vh solid #ddd;
+    position: relative;
+    background: #ff5659;
+}
+
+.back-button {
+    position: absolute;
+    left: 2vw;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: 4vh;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.title {
+    font-size: 3vh;
+    margin: 0;
+}
+
+.patient-info {
+    font-size: 2.5vh;
+    font-weight: bold;
+    margin: 2vh 0;
+}
+
+.instruction {
+    font-size: 2vh;
+    margin: 1vh 0;
+    padding: 1vh 2vw;
+    border: 0.1vh solid #ddd;
+    border-radius: 1vh;
+    display: inline-block;
+}
+
+.pesel-row {
+    display: flex;
+    justify-content: center;
+    gap: 1vw;
+    margin: 2vh 0;
+}
+
+.digit-box {
+    width: 4vw;
+    height: 4vw;
+    line-height: 4vw;
+    font-size: 2.5vh;
+    border: 0.2vh solid #333;
+    border-radius: 0.5vh;
+}
+
+.input-box {
+    width: 4vw;
+    height: 4vw;
+    font-size: 2.5vh;
+    border: 0.2vh solid #333;
+    border-radius: 0.5vh;
+}
+
+.verify-button {
+    position: absolute;
+    bottom: 2vh;
+    right: 2vw;
+    padding: 1.5vh 3vw;
+    font-size: 2vh;
+    border-radius: 2vh;
+    border: none;
+    background-color: #E6E6FA;
+    color: rebeccapurple;
+    cursor: pointer;
+}
+
+.retry-button {
+    padding: 2vh 4vw;
+    font-size: 3vh;
+    border-radius: 2vh;
+    border: none;
+    background-color: #d4edda;
+    color: black;
+    cursor: pointer;
+    margin-bottom: 2vh;
+}
+
+.attempt-badge {
+    margin-left: 2vw;
+    padding: 1vh 2vw;
+    font-size: 1.8vh;
+    border: 0.1vh solid #ccc;
+    border-radius: 1vh;
+}
+
+.error-toast {
+    background-color: #f8d7da;
+    color: black;
+    padding: 2vh 3vw;
+    border-radius: 1vh;
+    font-size: 2vh;
+    margin-bottom: 2vh;
+}
+
+.blocked-toast {
+    background-color: #f8d7da;
+    color: black;
+    padding: 3vh 4vw;
+    border-radius: 1vh;
+    font-size: 2.5vh;
+    text-align: center;
+}
+
+.exit-button {
+    position: absolute;
+    bottom: 2vh;
+    left: 2vw;
+    padding: 1.5vh 3vw;
+    font-size: 2vh;
+    border-radius: 2vh;
+    border: none;
+    background-color: #E6E6FA;
+    color: rebeccapurple;
+    cursor: pointer;
+}
+
+.exit-button2 {
+    position: absolute;
+    bottom: 2vh;
+    left: 2vw;
+    padding: 1.5vh 3vw;
+    font-size: 2vh;
+    border-radius: 2vh;
+    border: none;
+    background-color: #ff5659;
+    color: black;
+    cursor: pointer;
+}
+
+.center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5vh;
+}

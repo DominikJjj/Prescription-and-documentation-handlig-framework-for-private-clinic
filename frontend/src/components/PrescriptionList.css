@@ -1,0 +1,94 @@
+.presc-container {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    padding: 2vh 2vw;
+    box-sizing: border-box;
+    background: white;
+    font-family: sans-serif;
+    color: #333;
+}
+
+.presc-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 8vh;
+    border-bottom: 0.2vh solid #ddd;
+    margin-bottom: 2vh;
+    position: relative;
+}
+
+.presc-back {
+    position: absolute;
+    left: 2vw;
+    font-size: 3vh;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.presc-title {
+    flex: 1;
+    text-align: center;
+    font-size: 2.5vh;
+    margin: 0;
+}
+
+.presc-loading,
+.presc-error {
+    font-size: 2vh;
+    text-align: center;
+    margin-top: 4vh;
+}
+
+.presc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.presc-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5vh;
+    margin-bottom: 3vh;
+}
+
+.presc-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: 1vh 2vw;
+    font-size: 1.8vh;
+    width: fit-content;
+    border-radius: 0 2vh 2vh 0;
+}
+
+.presc-pill--header {
+    background: #f8d7da;
+    color: black;
+}
+
+.pill-icon {
+    margin-right: 1vw;
+    font-size: 2vh;
+}
+
+.presc-pill--med {
+    background: #d0e2e8;
+    color: black;
+    margin-left: 4vw;
+}
+
+.presc-exit {
+    position: absolute;
+    bottom: 2vh;
+    right: 2vw;
+    padding: 1.5vh 3vw;
+    font-size: 2vh;
+    border-radius: 2vh;
+    border: none;
+    background-color: #e6e6fa;
+    color: rebeccapurple;
+    cursor: pointer;
+}
